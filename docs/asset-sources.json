@@ -1,0 +1,128 @@
+[
+  {
+    "label": "Logo BCA putih",
+    "local_path": "images/brand/bca-logo-white.svg",
+    "source_page": "https://www.bca.co.id/id/Individu/produk/simpanan/Tahapan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Header/Header-Logo/logo-bca-white.svg?v=1",
+    "content_type": "image/svg+xml",
+    "retrieved_at": "2026-10-10",
+    "sha256": "5f79eee68b0e2c7745fb8eb6b156467059b328116c3a4ee98a318fe69044f812"
+  },
+  {
+    "label": "Favicon BCA",
+    "local_path": "images/brand/favicon-bca.png",
+    "source_page": "https://www.bca.co.id/id/Individu/produk/simpanan/Tahapan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Default-BCA/favicon-bca.png",
+    "content_type": "image/png",
+    "retrieved_at": "2026-10-10",
+    "sha256": "cb525281aaaeb0a1c0012c13cc60f34b7e53d2f82efd327abc9e7ca00dede83b"
+  },
+  {
+    "label": "BCA Sans Regular",
+    "local_path": "fonts/BCASans-Regular.woff2",
+    "source_page": "https://www.bca.co.id/id/Individu/produk/simpanan/Tahapan",
+    "source_url": "https://www.bca.co.id/fonts/bcasans/BCASans-Regular.woff2",
+    "content_type": "application/font-woff2",
+    "retrieved_at": "2026-10-10",
+    "sha256": "29122f0c86b2819e74699dbc2749a95c313e1d44822dcd733e23007c2b77de61"
+  },
+  {
+    "label": "Tahapan",
+    "local_path": "images/products/tahapan.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/tahapan/02_INDIVIDU_TAHAPAN_60.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "35dbd5a000fd8c3fe478d18cc365543fd49606f608e9a4a54102c066bd769808"
+  },
+  {
+    "label": "Tahapan Xpresi",
+    "local_path": "images/products/tahapan-xpresi.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/tahapan-xpresi/05_INDIVIDU_TAHAPAN-XPRESI_60.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "fdaa651b290f61e1aecc323f826a9eabcb662a777a17dffd7fa28f116463e36f"
+  },
+  {
+    "label": "Tahapan Berjangka",
+    "local_path": "images/products/tahapan-berjangka.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/tahapan-berjangka/07_INDIVIDU_TAHAKA_60.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "7fdc7d84469c56b1ad9bea490467ec52ad7a579e2fb5bc2d8391f02caad0b8d9"
+  },
+  {
+    "label": "Simpanan Pelajar",
+    "local_path": "images/products/simpanan-pelajar.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/simpanan-pelajar/09_INDIVIDU_SIMPEL_100.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "43506f8866314c233acfd534894029c22bf940c515eef5fc97f6889075f952c7"
+  },
+  {
+    "label": "Tapres",
+    "local_path": "images/products/tapres.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/tapres/20231102-Tapres-Mobile.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "33e8110150cef367f344597e6eb420d88c91c89b4a8e207be02b095f9080af6d"
+  },
+  {
+    "label": "TabunganKu",
+    "local_path": "images/products/tabunganku.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/tabunganKu/20231102-TabunganKu-Mobile.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "c636438b21271356ad1f1237bbb7e36ee871bc5835959ebf0fd84767743716d7"
+  },
+  {
+    "label": "Deposito Berjangka",
+    "local_path": "images/products/deposito-berjangka.jpg",
+    "source_page": "https://www.bca.co.id/id/individu/produk/simpanan",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/produk/simpanan/deposito-berjangka/14_INDIVIDU_DEPOSITO-BERJANGKA_100.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "2f11ec18ee3ad261f754ba36f0000beb88b62f1bbbde5984696d3ae5f7345ab4"
+  },
+  {
+    "label": "Menara BCA",
+    "local_path": "images/company/menara-bca.jpg",
+    "source_page": "https://www.bca.co.id/id/tentang-bca",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Desktop/tentang-bca/tentang-bca-desktop.jpg?w=2463&hash=C43CAC7CE3D3D7CDADC04231EAE57F41&v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "553af288c69631b71a4bc8004b41d6107fdfa259f0e214954b01a8ca4d73e2b0"
+  },
+  {
+    "label": "myBCA",
+    "local_path": "images/products/mybca.png",
+    "source_page": "https://www.bca.co.id/mybca",
+    "source_url": "https://pustaka.bca.co.id/files/mybca/2025/images/tentang_mybca-2.png",
+    "content_type": "image/png",
+    "retrieved_at": "2026-10-10",
+    "sha256": "408aa097bc44022b4725b118af5a07066b4cfc2f48a4de8555d8c20845e2afdf"
+  },
+  {
+    "label": "BCA mobile",
+    "local_path": "images/products/bca-mobile.jpg",
+    "source_page": "https://www.bca.co.id/id/Individu/layanan/e-banking/BCA-Mobile",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/layanan/e-banking/bca-mobile/44_INDIVIDU_E-BANKING-BCA-MOBILE_100.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "5343341bbdadc18e6c8b1d43194a9f804d7a3056005fed53b4175f62b2105c51"
+  },
+  {
+    "label": "KlikBCA",
+    "local_path": "images/products/klikbca.jpg",
+    "source_page": "https://www.bca.co.id/id/Individu/layanan/e-banking/KlikBCA",
+    "source_url": "https://www.bca.co.id/-/media/Feature/Banner/Product-Banner/Mobile/individu/layanan/e-banking/klikbca/45_INDIVIDU_E-BANKING-KLIK-BCA_60.jpg?v=1",
+    "content_type": "image/jpeg",
+    "retrieved_at": "2026-10-10",
+    "sha256": "00cc872e9858587866352a6bae4fdf42b57038ced083d1184a54897c76ea99c8"
+  }
+]
