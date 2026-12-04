@@ -11,13 +11,24 @@
             </button>
             <div class="collapse navbar-collapse" id="mainNavbar">
                 <ul class="navbar-nav ms-auto gap-lg-3">
-                    @foreach (['home' => 'Beranda', 'profile' => 'Profil Perusahaan', 'product-services.index' => 'Produk & Layanan', 'contact' => 'Kontak'] as $routeName => $label)
-                        @php($isActive = $routeName === 'product-services.index' ? request()->routeIs('product-services.*') : request()->routeIs($routeName))
-                        <li class="nav-item">
-                            <a class="nav-link {{ $isActive ? 'active' : '' }}" href="{{ route($routeName) }}"
-                                @if ($isActive) aria-current="page" @endif>{{ $label }}</a>
-                        </li>
-                    @endforeach
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('home') ? 'active' : '' }}" href="{{ route('home') }}">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('articles.index') ? 'active' : '' }}" href="{{ route('articles.index') }}">Artikel</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('gallery.index') ? 'active' : '' }}" href="{{ route('gallery.index') }}">Galeri</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('profile') ? 'active' : '' }}" href="{{ route('profile') }}">Profil Perusahaan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('product-services.*') ? 'active' : '' }}" href="{{ route('product-services.index') }}">Produk & Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('contact') ? 'active' : '' }}" href="{{ route('contact') }}">Kontak</a>
+                    </li>
                 </ul>
             </div>
         </div>
