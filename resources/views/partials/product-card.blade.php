@@ -2,7 +2,7 @@
     <article class="product-card h-100">
         <a class="product-image-link" href="{{ route('product-services.show', ['slug' => $productService->slug]) }}"
             tabindex="-1" aria-hidden="true">
-            <img class="product-image {{ $productService->slug === 'mybca' ? 'product-image--app' : '' }} {{ $productService->slug === 'tabunganku' ? 'product-image--tabunganku' : '' }}" src="{{ asset($productService->image) }}" alt=""
+            <img class="product-image {{ $productService->slug === 'mybca' ? 'product-image--app' : '' }} {{ $productService->slug === 'tabunganku' ? 'product-image--tabunganku' : '' }}" src="{{ asset(str_starts_with($productService->image, 'images/') ? $productService->image : 'storage/' . $productService->image) }}" alt=""
                 width="720" height="540" loading="lazy" decoding="async">
         </a>
         <div class="product-card-body">

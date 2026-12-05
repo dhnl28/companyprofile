@@ -64,6 +64,7 @@ class AdminBackendTest extends TestCase
 
         $gallery = \App\Models\Gallery::firstOrFail();
         Storage::disk('public')->assertExists($gallery->image);
+        $this->get(route('storage.public', ['path' => $gallery->image]))->assertOk();
 
         $this->put(route('admin.galleries.update', $gallery->id), [
             'title' => 'Foto Acara Terbaru',

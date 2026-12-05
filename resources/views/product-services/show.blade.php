@@ -12,7 +12,7 @@
             <div class="row gy-4 gx-lg-5 align-items-start">
                 <div class="col-lg-5">
                     <figure class="mb-0">
-                        <img class="detail-image" src="{{ asset($productService->image) }}" alt="Visual {{ $productService->name }} dari BCA"
+                        <img class="detail-image" src="{{ asset(str_starts_with($productService->image, 'images/') ? $productService->image : 'storage/' . $productService->image) }}" alt="Visual {{ $productService->name }} dari BCA"
                             width="{{ $productService->slug === 'mybca' ? 636 : 375 }}"
                             height="{{ match ($productService->slug) { 'mybca' => 400, 'bca-mobile' => 812, default => 667 } }}">
                         <figcaption class="image-note mt-2">Gambar: <a href="{{ $productService->source_url }}" target="_blank" rel="noopener noreferrer">BCA</a></figcaption>

@@ -102,6 +102,20 @@ class CompanyPagesTest extends TestCase
         }
     }
 
+    public function test_uploaded_product_images_use_the_public_storage_url(): void
+    {
+        $this->seed(ProductServiceSeeder::class);
+        $productService = ProductService::firstOrFail();
+        $productService->update(['image' => 'products/uploaded-product.jpg']);
+
+        $imageUrl = asset('storage/products/uploaded-product.jpg');
+
+        $this->get(route('home'))->assertOk()->assertSee($imageUrl, false);
+        $this->get(route('product-services.show', ['slug' => $productService->slug]))
+            ->assertOk()
+            ->assertSee($imageUrl, false);
+    }
+
     public function test_contact_uses_verified_contact_links(): void
     {
         $this->get(route('contact'))->assertOk()
