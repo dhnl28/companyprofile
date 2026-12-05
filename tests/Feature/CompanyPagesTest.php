@@ -24,6 +24,19 @@ class CompanyPagesTest extends TestCase
         }
     }
 
+    public function test_articles_and_gallery_are_public_pages(): void
+    {
+        $this->assertSame('/artikel', parse_url(route('articles.index'), PHP_URL_PATH));
+        $this->get(route('articles.index'))
+            ->assertOk()
+            ->assertSee(route('articles.index'), false);
+
+        $this->assertSame('/galeri', parse_url(route('gallery.index'), PHP_URL_PATH));
+        $this->get(route('gallery.index'))
+            ->assertOk()
+            ->assertSee(route('gallery.index'), false);
+    }
+
     public function test_home_shows_only_active_selected_products(): void
     {
         $this->seed(ProductServiceSeeder::class);

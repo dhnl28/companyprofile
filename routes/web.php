@@ -20,6 +20,19 @@ Route::get('/produk-layanan', [ProductServiceController::class, 'index'])
 Route::get('/produk-layanan/{slug}', [ProductServiceController::class, 'show'])
     ->name('product-services.show');
 
+// Halaman publik
+Route::get('/artikel', function () {
+    $articles = Article::latest()->get();
+
+    return view('pages.articles', compact('articles'));
+})->name('articles.index');
+
+Route::get('/galeri', function () {
+    $galleries = Gallery::latest()->get();
+
+    return view('pages.gallery', compact('galleries'));
+})->name('gallery.index');
+
 // Auth
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class, 'login']);
@@ -54,18 +67,6 @@ Route::middleware('admin')->prefix('admin')->group(function () {
     Route::put('/galleries/{id}', [AdminController::class, 'updateGallery'])->name('admin.galleries.update');
     Route::delete('/galleries/{id}', [AdminController::class, 'deleteGallery'])->name('admin.galleries.delete');
 
-    // Frontend Artikel
-    Route::get('/artikel', function () {
-    $articles = Article::latest()->get();
-    return view('pages.articles', compact('articles'));
-    })->name('articles.index');
-
-    // Frontend Galeri
-    Route::get('/galeri', function () {
-    $galleries = Gallery::latest()->get();
-    return view('pages.gallery', compact('galleries'));
-    })->name('gallery.index');
-    
     Route::resource('profiles', CompanyProfileController::class)
     ->except('show')
     ->names('admin.profiles');
